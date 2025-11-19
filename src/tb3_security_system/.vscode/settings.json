@@ -1,0 +1,26 @@
+{
+  "python.autoComplete.extraPaths": [
+    "/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages",
+    "/home/asd/robot_ws/install/tb3_server/local/lib/python3.10/dist-packages",
+    "/home/asd/robot_ws/build/tb3_safety_tools",
+    "/home/asd/robot_ws/install/tb3_safety_tools/lib/python3.10/site-packages",
+    "/home/asd/robot_ws/build/my_turtlebot_pkg",
+    "/home/asd/robot_ws/install/my_turtlebot_pkg/lib/python3.10/site-packages",
+    "/home/asd/robot_ws/build/my_qt_ros_rclpy_pkg",
+    "/home/asd/robot_ws/install/my_qt_ros_rclpy_pkg/lib/python3.10/site-packages",
+    "/opt/ros/humble/lib/python3.10/site-packages",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+  ],
+  "python.analysis.extraPaths": [
+    "/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages",
+    "/home/asd/robot_ws/install/tb3_server/local/lib/python3.10/dist-packages",
+    "/home/asd/robot_ws/build/tb3_safety_tools",
+    "/home/asd/robot_ws/install/tb3_safety_tools/lib/python3.10/site-packages",
+    "/home/asd/robot_ws/build/my_turtlebot_pkg",
+    "/home/asd/robot_ws/install/my_turtlebot_pkg/lib/python3.10/site-packages",
+    "/home/asd/robot_ws/build/my_qt_ros_rclpy_pkg",
+    "/home/asd/robot_ws/install/my_qt_ros_rclpy_pkg/lib/python3.10/site-packages",
+    "/opt/ros/humble/lib/python3.10/site-packages",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+  ]
+}

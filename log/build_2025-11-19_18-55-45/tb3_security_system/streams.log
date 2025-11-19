@@ -1,0 +1,63 @@
+[0.503s] Invoking command in '/home/asd/ros2_ws/src/tb3_security_system': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tb3_security_system build --build-base /home/asd/ros2_ws/build/tb3_security_system/build install --record /home/asd/ros2_ws/build/tb3_security_system/install.log --single-version-externally-managed install_data
+[0.701s] running egg_info
+[0.702s] writing ../../build/tb3_security_system/tb3_security_system.egg-info/PKG-INFO
+[0.702s] writing dependency_links to ../../build/tb3_security_system/tb3_security_system.egg-info/dependency_links.txt
+[0.702s] writing entry points to ../../build/tb3_security_system/tb3_security_system.egg-info/entry_points.txt
+[0.703s] writing requirements to ../../build/tb3_security_system/tb3_security_system.egg-info/requires.txt
+[0.703s] writing top-level names to ../../build/tb3_security_system/tb3_security_system.egg-info/top_level.txt
+[0.704s] reading manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+[0.705s] writing manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+[0.705s] running build
+[0.705s] running build_py
+[0.705s] copying tb3_security_system/__init__.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system
+[0.706s] creating /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/behavior_manager_back.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/behavior_manager.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/__init__.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/simple_navigator_back.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/simple_navigator.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/image_bridge.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/obstacle_monitor.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/goal_manager_bak.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/tb3_gui.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/goal_manager.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.706s] copying tb3_security_system/nodes/behavior_manager_back2.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+[0.707s] running install
+[0.707s] running install_lib
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/__init__.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system
+[0.708s] creating /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/behavior_manager_back.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/behavior_manager.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/__init__.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/simple_navigator_back.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/simple_navigator.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/image_bridge.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/obstacle_monitor.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/goal_manager_bak.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/tb3_gui.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/goal_manager.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.708s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/behavior_manager_back2.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+[0.709s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/__init__.py to __init__.cpython-310.pyc
+[0.709s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/behavior_manager_back.py to behavior_manager_back.cpython-310.pyc
+[0.709s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/behavior_manager.py to behavior_manager.cpython-310.pyc
+[0.711s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/__init__.py to __init__.cpython-310.pyc
+[0.711s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/simple_navigator_back.py to simple_navigator_back.cpython-310.pyc
+[0.712s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/simple_navigator.py to simple_navigator.cpython-310.pyc
+[0.713s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/image_bridge.py to image_bridge.cpython-310.pyc
+[0.713s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/obstacle_monitor.py to obstacle_monitor.cpython-310.pyc
+[0.714s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/goal_manager_bak.py to goal_manager_bak.cpython-310.pyc
+[0.714s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/tb3_gui.py to tb3_gui.cpython-310.pyc
+[0.715s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/goal_manager.py to goal_manager.cpython-310.pyc
+[0.715s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/behavior_manager_back2.py to behavior_manager_back2.cpython-310.pyc
+[0.716s] running install_data
+[0.716s] running install_egg_info
+[0.717s] removing '/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info' (and everything under it)
+[0.718s] Copying ../../build/tb3_security_system/tb3_security_system.egg-info to /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info
+[0.718s] running install_scripts
+[0.734s] Installing behavior_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.734s] Installing goal_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.734s] Installing gui_main script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.734s] Installing obstacle_monitor script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.734s] Installing simple_navigator script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.735s] writing list of installed files to '/home/asd/ros2_ws/build/tb3_security_system/install.log'
+[0.751s] Invoked command in '/home/asd/ros2_ws/src/tb3_security_system' returned '0': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tb3_security_system build --build-base /home/asd/ros2_ws/build/tb3_security_system/build install --record /home/asd/ros2_ws/build/tb3_security_system/install.log --single-version-externally-managed install_data

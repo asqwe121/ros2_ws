@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/tb3_security_system/tb3_security_system.egg-info/PKG-INFO
+writing dependency_links to ../../build/tb3_security_system/tb3_security_system.egg-info/dependency_links.txt
+writing entry points to ../../build/tb3_security_system/tb3_security_system.egg-info/entry_points.txt
+writing requirements to ../../build/tb3_security_system/tb3_security_system.egg-info/requires.txt
+writing top-level names to ../../build/tb3_security_system/tb3_security_system.egg-info/top_level.txt
+reading manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+writing manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/tb3_security_system/tb3_security_system.egg-info to /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info
+running install_scripts
+Installing behavior_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing goal_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing gui_main script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing obstacle_monitor script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing simple_navigator script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+writing list of installed files to '/home/asd/ros2_ws/build/tb3_security_system/install.log'

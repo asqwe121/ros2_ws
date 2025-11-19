@@ -1,0 +1,57 @@
+[0.549s] Invoking command in '/home/asd/ros2_ws/build/tb3_security_system': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/asd/ros2_ws/build/tb3_security_system/build
+[0.777s] running develop
+[0.950s] Removing /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3-security-system.egg-link (link to .)
+[0.967s] Invoked command in '/home/asd/ros2_ws/build/tb3_security_system' returned '0': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/asd/ros2_ws/build/tb3_security_system/build
+[0.968s] Invoking command in '/home/asd/ros2_ws/src/tb3_security_system': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tb3_security_system build --build-base /home/asd/ros2_ws/build/tb3_security_system/build install --record /home/asd/ros2_ws/build/tb3_security_system/install.log --single-version-externally-managed install_data --force
+[1.195s] running egg_info
+[1.195s] writing ../../build/tb3_security_system/tb3_security_system.egg-info/PKG-INFO
+[1.195s] writing dependency_links to ../../build/tb3_security_system/tb3_security_system.egg-info/dependency_links.txt
+[1.195s] writing entry points to ../../build/tb3_security_system/tb3_security_system.egg-info/entry_points.txt
+[1.196s] writing requirements to ../../build/tb3_security_system/tb3_security_system.egg-info/requires.txt
+[1.196s] writing top-level names to ../../build/tb3_security_system/tb3_security_system.egg-info/top_level.txt
+[1.197s] reading manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+[1.198s] writing manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+[1.198s] running build
+[1.198s] running build_py
+[1.198s] creating /home/asd/ros2_ws/build/tb3_security_system/build
+[1.198s] creating /home/asd/ros2_ws/build/tb3_security_system/build/lib
+[1.198s] creating /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system
+[1.198s] copying tb3_security_system/__init__.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system
+[1.198s] running install
+[1.198s] running install_lib
+[1.199s] creating /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system
+[1.199s] copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/__init__.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system
+[1.199s] byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/__init__.py to __init__.cpython-310.pyc
+[1.200s] running install_data
+[1.200s] copying resource/tb3_security_system -> /home/asd/ros2_ws/install/tb3_security_system/share/ament_index/resource_index/packages
+[1.200s] copying package.xml -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system
+[1.200s] copying launch/nav2_slam_tb3.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/b_mode_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/full_system.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/spawn_4_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/slam_tb3_1.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/sim_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/gui_with_bm.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/spawn_world_and_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/real_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/nav2_slam_tb3.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.200s] copying launch/b_mode_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/full_system.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/spawn_4_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/slam_tb3_1.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/sim_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/gui_with_bm.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/spawn_world_and_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying launch/real_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[1.201s] copying tb3_security_system/maps/my_map.yaml -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+[1.201s] copying tb3_security_system/maps/my_map.pgm -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+[1.201s] running install_egg_info
+[1.203s] Copying ../../build/tb3_security_system/tb3_security_system.egg-info to /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info
+[1.203s] running install_scripts
+[1.219s] Installing behavior_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[1.219s] Installing goal_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[1.219s] Installing gui_main script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[1.219s] Installing obstacle_monitor script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[1.219s] Installing simple_navigator script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[1.219s] writing list of installed files to '/home/asd/ros2_ws/build/tb3_security_system/install.log'
+[1.242s] Invoked command in '/home/asd/ros2_ws/src/tb3_security_system' returned '0': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tb3_security_system build --build-base /home/asd/ros2_ws/build/tb3_security_system/build install --record /home/asd/ros2_ws/build/tb3_security_system/install.log --single-version-externally-managed install_data --force

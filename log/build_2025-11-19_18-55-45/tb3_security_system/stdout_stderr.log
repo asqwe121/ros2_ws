@@ -1,0 +1,61 @@
+running egg_info
+writing ../../build/tb3_security_system/tb3_security_system.egg-info/PKG-INFO
+writing dependency_links to ../../build/tb3_security_system/tb3_security_system.egg-info/dependency_links.txt
+writing entry points to ../../build/tb3_security_system/tb3_security_system.egg-info/entry_points.txt
+writing requirements to ../../build/tb3_security_system/tb3_security_system.egg-info/requires.txt
+writing top-level names to ../../build/tb3_security_system/tb3_security_system.egg-info/top_level.txt
+reading manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+writing manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+running build
+running build_py
+copying tb3_security_system/__init__.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system
+creating /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/behavior_manager_back.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/behavior_manager.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/__init__.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/simple_navigator_back.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/simple_navigator.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/image_bridge.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/obstacle_monitor.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/goal_manager_bak.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/tb3_gui.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/goal_manager.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+copying tb3_security_system/nodes/behavior_manager_back2.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes
+running install
+running install_lib
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/__init__.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system
+creating /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/behavior_manager_back.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/behavior_manager.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/__init__.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/simple_navigator_back.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/simple_navigator.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/image_bridge.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/obstacle_monitor.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/goal_manager_bak.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/tb3_gui.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/goal_manager.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/nodes/behavior_manager_back2.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/behavior_manager_back.py to behavior_manager_back.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/behavior_manager.py to behavior_manager.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/simple_navigator_back.py to simple_navigator_back.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/simple_navigator.py to simple_navigator.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/image_bridge.py to image_bridge.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/obstacle_monitor.py to obstacle_monitor.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/goal_manager_bak.py to goal_manager_bak.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/tb3_gui.py to tb3_gui.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/goal_manager.py to goal_manager.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/nodes/behavior_manager_back2.py to behavior_manager_back2.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/tb3_security_system/tb3_security_system.egg-info to /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info
+running install_scripts
+Installing behavior_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing goal_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing gui_main script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing obstacle_monitor script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing simple_navigator script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+writing list of installed files to '/home/asd/ros2_ws/build/tb3_security_system/install.log'

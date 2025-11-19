@@ -1,0 +1,41 @@
+[0.532s] Invoking command in '/home/asd/ros2_ws/build/tb3_security_system': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/asd/ros2_ws/build/tb3_security_system/build --no-deps symlink_data
+[0.761s] running develop
+[0.924s] running egg_info
+[0.924s] creating tb3_security_system.egg-info
+[0.924s] writing tb3_security_system.egg-info/PKG-INFO
+[0.924s] writing dependency_links to tb3_security_system.egg-info/dependency_links.txt
+[0.924s] writing entry points to tb3_security_system.egg-info/entry_points.txt
+[0.925s] writing requirements to tb3_security_system.egg-info/requires.txt
+[0.925s] writing top-level names to tb3_security_system.egg-info/top_level.txt
+[0.925s] writing manifest file 'tb3_security_system.egg-info/SOURCES.txt'
+[0.926s] reading manifest file 'tb3_security_system.egg-info/SOURCES.txt'
+[0.927s] writing manifest file 'tb3_security_system.egg-info/SOURCES.txt'
+[0.928s] running build_ext
+[0.928s] Creating /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3-security-system.egg-link (link to .)
+[0.929s] Installing behavior_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.929s] Installing goal_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.929s] Installing gui_main script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.929s] Installing obstacle_monitor script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.929s] Installing simple_navigator script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+[0.929s] 
+[0.929s] Installed /home/asd/ros2_ws/build/tb3_security_system
+[0.929s] running symlink_data
+[0.930s] creating /home/asd/ros2_ws/install/tb3_security_system/share/ament_index
+[0.930s] creating /home/asd/ros2_ws/install/tb3_security_system/share/ament_index/resource_index
+[0.930s] creating /home/asd/ros2_ws/install/tb3_security_system/share/ament_index/resource_index/packages
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/resource/tb3_security_system -> /home/asd/ros2_ws/install/tb3_security_system/share/ament_index/resource_index/packages
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/package.xml -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system
+[0.930s] creating /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/nav2_slam_tb3.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/b_mode_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/full_system.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/spawn_4_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/slam_tb3_1.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/sim_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/gui_with_bm.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/spawn_world_and_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/launch/real_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+[0.930s] creating /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+[0.930s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/tb3_security_system/maps/my_map.yaml -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+[0.931s] symbolically linking /home/asd/ros2_ws/build/tb3_security_system/tb3_security_system/maps/my_map.pgm -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+[0.952s] Invoked command in '/home/asd/ros2_ws/build/tb3_security_system' returned '0': PYTHONPATH=/home/asd/ros2_ws/build/tb3_security_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/asd/ros2_ws/build/tb3_security_system/build --no-deps symlink_data

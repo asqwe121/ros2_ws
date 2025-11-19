@@ -1,0 +1,53 @@
+running develop
+Removing /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3-security-system.egg-link (link to .)
+running egg_info
+writing ../../build/tb3_security_system/tb3_security_system.egg-info/PKG-INFO
+writing dependency_links to ../../build/tb3_security_system/tb3_security_system.egg-info/dependency_links.txt
+writing entry points to ../../build/tb3_security_system/tb3_security_system.egg-info/entry_points.txt
+writing requirements to ../../build/tb3_security_system/tb3_security_system.egg-info/requires.txt
+writing top-level names to ../../build/tb3_security_system/tb3_security_system.egg-info/top_level.txt
+reading manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+writing manifest file '../../build/tb3_security_system/tb3_security_system.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/asd/ros2_ws/build/tb3_security_system/build
+creating /home/asd/ros2_ws/build/tb3_security_system/build/lib
+creating /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system
+copying tb3_security_system/__init__.py -> /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system
+running install
+running install_lib
+creating /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system
+copying /home/asd/ros2_ws/build/tb3_security_system/build/lib/tb3_security_system/__init__.py -> /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system
+byte-compiling /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/tb3_security_system -> /home/asd/ros2_ws/install/tb3_security_system/share/ament_index/resource_index/packages
+copying package.xml -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system
+copying launch/nav2_slam_tb3.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/b_mode_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/full_system.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/spawn_4_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/slam_tb3_1.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/sim_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/gui_with_bm.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/spawn_world_and_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/real_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/nav2_slam_tb3.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/b_mode_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/full_system.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/spawn_4_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/slam_tb3_1.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/sim_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/gui_with_bm.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/spawn_world_and_boxes.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying launch/real_two_robots.launch.py -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/launch
+copying tb3_security_system/maps/my_map.yaml -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+copying tb3_security_system/maps/my_map.pgm -> /home/asd/ros2_ws/install/tb3_security_system/share/tb3_security_system/maps
+running install_egg_info
+Copying ../../build/tb3_security_system/tb3_security_system.egg-info to /home/asd/ros2_ws/install/tb3_security_system/lib/python3.10/site-packages/tb3_security_system-0.0.0-py3.10.egg-info
+running install_scripts
+Installing behavior_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing goal_manager script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing gui_main script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing obstacle_monitor script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+Installing simple_navigator script to /home/asd/ros2_ws/install/tb3_security_system/lib/tb3_security_system
+writing list of installed files to '/home/asd/ros2_ws/build/tb3_security_system/install.log'
